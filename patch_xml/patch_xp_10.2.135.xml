@@ -12,4 +12,13 @@
     <description>DE Mit diesem Patch starten SIP-Gateways auf XCC-Servern mit mehreren IP-Adressen zuverlässig, auch wenn ihr Port auf einer anderen IP-Adresse des Servers schon belegt ist. Belegen kann ihn ein anderes Gateway oder irgendeine andere Anwendung. EN With this patch, SIP gateways on XCC servers with several IP addresses start reliably, even if their port is already in use on another IP address of the server. It can be in use by another gateway or by any other application.</description>
     <downloadlink>https://github.com/C4BCSMORG/Patches/raw/main/V10.2.135/2026-11-09_sip_gateway_now_starts_if_its_port_is_in_use_on_another_ip_address_xphone_10.2.135.0.exe</downloadlink>
   </patch>
+  <patch>
+    <name>2026-11-23 Server-Überlast bei sehr langen Suchbegriffen in der Volltextsuche</name>
+    <version>10.2.135.0</version>
+    <files>
+      <file>Bin/VDirEngineCommon.dll</file>
+    </files>
+    <description>DE Dieser Patch behebt das Problem, dass der XPhone Server durch einen extrem langen Suchbegriff plötzlich auf nahezu 100 % CPU geht, Clients abgemeldet werden und Suchen hängen EN This patch fixes the issue where an extremely long search term causes the XPhone Server to suddenly use nearly 100% CPU, resulting in clients being logged out and searches freezing.</description>
+    <downloadlink>https://github.com/C4BCSMORG/Patches/raw/main/V10.2.135/2026-11-23_server-ueberlast_bei_sehr_langen_suchbegriffen_in_der_volltextsuche_xphone_10.2.135.0.exe</downloadlink>
+  </patch>
 </patches>
