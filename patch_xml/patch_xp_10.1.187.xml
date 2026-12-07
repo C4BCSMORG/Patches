@@ -56,4 +56,14 @@
     <description>DE Dieser Patch behebt einen Fehler, durch den der IVMail2Fax-Dienst nicht mehr funktionierte, da die BlackIce-Drucker-Pipes nicht geschlossen wurden. Dieser Patch enthält Korrekturen für einige MIME-DLLs. EN This patch fixes an error where IVMail2Fax service stopped working due to failure to close BlackIce printer pipes. This patch includes fixes of some mime dll's.</description>
     <downloadlink>https://github.com/C4BCSMORG/Patches/raw/main/V10.1.187/2026-09-28_ivmail2fax_faxerstellung_funktioniert_nicht_mehr_ext_fix2_xphone_10.1.187.0.exe</downloadlink>
   </patch>
+  <patch>
+    <name>2026-11-11 CloudPBX_Pwd_COLR_Fix</name>
+    <version>10.1.187.0</version>
+    <files>
+      <file>Bin/BroadsoftPbx.dll</file>
+      <file>Bin/PbxLib.dll</file>
+    </files>
+    <description>DE Umlaute können in Passwörtern verwendet werden. Bei ausgehenden Anrufen auf COLR-Ziel wird im Journal trotzdem die gewählte Rufnummer angezeigt. EN Umlauts can be used in passwords. For outgoing calls to a COLR destination, the dialed number is still displayed in the log.</description>
+    <downloadlink>https://github.com/C4BCSMORG/Patches/raw/main/V10.1.187/2026-11-11_cloudpbx_pwd_colr_fix_xphone_10.1.187.0.exe</downloadlink>
+  </patch>
 </patches>
